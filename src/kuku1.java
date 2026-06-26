@@ -13,6 +13,7 @@ public class kuku1 {
 			}
 			System.out.println();
 		}
+		System.out.println("ね　む　い　な　←ここから読む");
 	}
 
 }
